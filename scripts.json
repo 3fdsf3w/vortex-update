@@ -1,0 +1,27 @@
+[
+    {
+        "name": "Super Internet Booster",
+        "commands": [
+            "ipconfig /flushdns",
+            "netsh winsock reset",
+            "netsh int ip reset",
+            "netsh interface tcp set global autotuninglevel=disabled"
+        ]
+    },
+    {
+        "name": "Ultra Game Mode",
+        "commands": [
+            "powercfg -setactive SCHEME_MIN",
+            "taskkill /f /im chrome.exe",
+            "taskkill /f /im discord.exe",
+            "wsreset.exe"
+        ]
+    },
+    {
+        "name": "System Health Check",
+        "commands": [
+            "sfc /scannow",
+            "chkdsk C:"
+        ]
+    }
+]
